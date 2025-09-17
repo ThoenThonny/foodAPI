@@ -1,0 +1,72 @@
+[
+    {
+        "id":1,
+        "image":"https://images.immediate.co.uk/production/volatile/sites/30/2022/08/Corndogs-7832ef6.jpg?quality=90&resize=556,505",
+        "title":"Hot Dog",
+        "dis":"Good Food",
+        "price":5.23
+    },
+    {
+        "id":2,
+        "image":"https://media.sunbasket.com/2020/08/Faroe-Islands-Salmon_Square_Web-1024x683.jpg",
+        "title":"Sal Mon",
+        "dis":"Best fish food for you",
+        "price":4.50
+    },
+    {
+        "id":3,
+        "image":"https://hungryforhalaal.co.za/wp-content/uploads/2024/07/Healthiest-Fast-Food-Hungry-for-Halaal1.jpg",
+        "title":"Berger",
+        "dis":"Best  food for you",
+        "price":3.34
+    },
+    {
+        "id":4,
+        "image":"https://upload.wikimedia.org/wikipedia/commons/9/91/Pizza-3007395.jpg",
+        "title":"Pizza",
+        "dis":"Best  food for you",
+        "price":4.15
+    },
+     {
+        "id":5,
+        "image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVh-GcWv6xLPEd8AdT7HnDK88NvnamZcoXrR8ipwjRIUrdEPzD4rKNgxq-9NsUm6oZrdo&usqp=CAU",
+        "title":"Ah Mok",
+        "dis":"The Khmer Food",
+        "price":3
+    },
+     {
+        "id":6,
+        "image":"https://stc-vendors.oss-ap-southeast-1.aliyuncs.com/uploads/20250512/51e048a4865d24a6d72ab6a6f3a1dfa9.jpg",
+        "title":"បាញ់ឆែវ",
+        "dis":"The Khmer Food",
+        "price":3.50
+    },
+     {
+        "id":7,
+        "image":"https://i.pinimg.com/736x/47/41/44/47414448166bc99e09878559ade8ed6d.jpg",
+        "title":"មាន់ដុតទឹកដូង",
+        "dis":"The Khmer Food",
+        "price":10.75
+    },
+     {
+        "id":8,
+        "image":"https://www.shutterstock.com/image-photo/traditional-khmer-barbonymus-altus-fish-260nw-2499478787.jpg",
+        "title":"ត្រីអាំង",
+        "dis":"The Khmer Food",
+        "price":3
+    },
+     {
+        "id":9,
+        "image":"https://vietnamtimes.thoidai.com.vn/stores/news_dataimages/minhchauvnt/122021/21/10/2815_nom-banh-chok-1-1200x918.jpg?rt=20211221102817",
+        "title":"នំបាញ់ចុក",
+        "dis":"The Khmer Food",
+        "price":2
+    },
+     {
+        "id":10,
+        "image":"https://i0.wp.com/cambodia-explorer.com/wp-content/uploads/2019/08/20190816_122439-01-scaled.jpeg?fit=2560%2C2050&ssl=1",
+        "title":"Lot cha",
+        "dis":"The Best Food For you",
+        "price":2
+    }
+]
